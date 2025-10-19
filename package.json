@@ -1,0 +1,20 @@
+{
+  "name": "free-ai-assistant-website",
+  "version": "1.0.0",
+  "description": "Free website with a built-in AI assistant (local rule-based + optional remote LLM proxy)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7",
+    "ws": "^8.13.0",
+    "body-parser": "^1.20.2"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT"
+}
